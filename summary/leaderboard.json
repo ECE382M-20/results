@@ -13,10 +13,10 @@
   },
   "frontier": [
     {
-      "commit": "bd1360f00392a3ae6820424ecfaf95b3d29a33f5",
+      "commit": "e472f7b9e1ff24ca9726eee9b6e3c9cff3959a95",
       "score_100": 82.4,
       "team": "group-12",
-      "tokens_per_second": 1.67
+      "tokens_per_second": 1.83
     },
     {
       "commit": "bed486da75113a1d66e99b0674a17dab7081447e",
@@ -89,7 +89,7 @@
       "tokens_per_second": 295.82
     }
   ],
-  "generated_at": 1795907501.3727198,
+  "generated_at": 1795930237.7077386,
   "min_score_100": 20,
   "min_tokens_per_second": 0.5,
   "skipped_runs": 2,
@@ -156,10 +156,17 @@
       },
       {
         "commit": "bd1360f00392a3ae6820424ecfaf95b3d29a33f5",
-        "on_frontier": true,
+        "on_frontier": false,
         "score_100": 82.4,
         "team": "group-12",
         "tokens_per_second": 1.67
+      },
+      {
+        "commit": "e472f7b9e1ff24ca9726eee9b6e3c9cff3959a95",
+        "on_frontier": true,
+        "score_100": 82.4,
+        "team": "group-12",
+        "tokens_per_second": 1.83
       },
       {
         "commit": "ed08665c3e0388857955361d58d11c894b84286b",
@@ -348,6 +355,7 @@
         "on_frontier": false,
         "score_100": 24.1,
         "team": "group-25",
+        "team_name": "Team 14",
         "tokens_per_second": 4.63
       },
       {
@@ -355,6 +363,7 @@
         "on_frontier": false,
         "score_100": 24.2,
         "team": "group-25",
+        "team_name": "Team 14",
         "tokens_per_second": 4.67
       },
       {
@@ -362,7 +371,18 @@
         "on_frontier": false,
         "score_100": 24.2,
         "team": "group-25",
+        "team_name": "Team 14",
         "tokens_per_second": 5.41
+      }
+    ],
+    "group-27": [
+      {
+        "commit": "2d8f6d8a31db3737afe2114a3184eceb9985a88a",
+        "on_frontier": false,
+        "score_100": 54.8,
+        "team": "group-27",
+        "team_name": "Team 6",
+        "tokens_per_second": 2.23
       }
     ],
     "group-4": [
@@ -872,5 +892,5 @@
       }
     ]
   },
-  "total_runs": 97
+  "total_runs": 99
 }
