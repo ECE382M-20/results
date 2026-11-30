@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-11-30 08:58:19 UTC · 119 run(s) across 17 team(s).
+Generated 2026-11-30 09:08:18 UTC · 120 run(s) across 17 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -13,7 +13,7 @@ To be ranked, a run needs a score of at least 20 and at least 0.5 tok/s. Runs be
 | Team 23 | 27.5 | 320.32 | `45e8641b` | 1 |
 | Team 2 | 30.3 | 295.82 | `9e899239` | 2 |
 | Team 20 | 22.9 | 72.48 | `b047746f` | 0 |
-| Team 9 | 22.9 | 36.60 | `e4bcbb2e` | 0 |
+| Team 9 | 22.9 | 36.60 | `2ef223e2` | 0 |
 | Team 14 | 41.5 | 23.10 | `3b363530` | 2 |
 | Team 10 | 43.0 | 18.81 | `50d6bfd2` | 3 |
 | Team 12 | 48.4 | 11.35 | `aafda2a8` | 2 |
