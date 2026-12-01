@@ -1,10 +1,8 @@
 # Results
 
-Generated 2026-12-01 16:50:44 UTC · 149 run(s) across 20 team(s).
+Generated 2026-12-01 16:56:01 UTC · 149 run(s) across 20 team(s).
 
 ![Pareto frontier](summary/pareto.png)
-
-To be ranked, a run needs a score of at least 20 and at least 0.5 tok/s. Runs below that are archived but shown as red x's on the plot.
 
 ## Fastest passing run per team
 
