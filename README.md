@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-01 22:36:02 UTC · 155 run(s) across 20 team(s).
+Generated 2026-12-01 23:13:10 UTC · 156 run(s) across 20 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -34,10 +34,10 @@ Generated 2026-12-01 22:36:02 UTC · 155 run(s) across 20 team(s).
 | team | score | tok/s | commit | frontier runs |
 | --- | ---: | ---: | --- | ---: |
 | [Team 24](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-12) | 87.2 | 2.75 | [`4c879b47`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-12/commit/4c879b47d32ac11bf362e828d0a44f31a402d5fb) | 3 |
+| [Team 12](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8) | 83.2 | 2.05 | [`04a319ef`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8/commit/04a319ef9fe78258d86074865286e76af853ed98) | 2 |
 | [Team 17](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15) | 80.7 | 1.62 | [`d1d9ab95`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15/commit/d1d9ab954f93897a1ff205c64bfccce91c943eb9) | 0 |
 | [Team 8](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3) | 74.9 | 0.60 | [`31b28dc7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3/commit/31b28dc7118e0f44f45f90c81d63dd35a9e0813d) | 0 |
 | [Team 15](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16) | 74.0 | 4.82 | [`388a3220`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16/commit/388a3220eee91561bb04f3e2c56b52531685200b) | 0 |
-| [Team 12](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8) | 71.7 | 2.29 | [`bed486da`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8/commit/bed486da75113a1d66e99b0674a17dab7081447e) | 2 |
 | [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 70.2 | 2.12 | [`db83b780`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/db83b78024ba7c0a8629479e18413dca5fb43c94) | 1 |
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 68.5 | 3.54 | [`e2b587c7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/e2b587c70a39ab5b3256bbda8a5a8a143c71db33) | 0 |
 | [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 62.8 | 9.35 | [`301bad39`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/301bad390e7d5ccb0be93874144f956f3a5818fa) | 1 |
