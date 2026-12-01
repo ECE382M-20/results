@@ -63,5 +63,6 @@
   "repo": "ECE382M-20/ece382m-20-fa26-project-group-8",
   "schema_version": 1,
   "team": "group-8",
-  "team_name": "Team 12"
+  "team_name": "Team 12",
+  "vetoed": "benchmark server was killed mid-run (out of memory); throughput not valid"
 }
