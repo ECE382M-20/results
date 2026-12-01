@@ -1,0 +1,66 @@
+{
+  "commit": "1b3b0872aedf199b93664a4d11e5da3511914be9",
+  "finished_at": 1796083993.6509275,
+  "job_id": 225,
+  "metrics": {
+    "score_100": 25.0,
+    "tokens_per_second": 1.27
+  },
+  "passed": true,
+  "raw": {
+    "environment": {
+      "agent_version": "0.4.2",
+      "bitstream": "design.bit",
+      "board": "Ultra96-V2",
+      "fabric": {
+        "built": "2026/11/25 09:44:32",
+        "clocks_mhz": {
+          "fclk0": 99.999,
+          "fclk1": 99.999,
+          "fclk2": 99.999,
+          "fclk3": 99.999
+        },
+        "design_name": "system_wrapper;UserID=0XFFFFFFFF;Version=2022.2",
+        "hwh_used": true,
+        "ip_blocks": [
+          "ps",
+          "soc21_tile_0"
+        ],
+        "part": "xczu3eg-sbva484-1-i",
+        "warnings": []
+      },
+      "finished_at": 1796036565.545119,
+      "source": "stdout",
+      "started_at": 1796034555.0601354,
+      "temperature": {
+        "after_c": {
+          "pl_temp": 48.6,
+          "ps_temp": 49.6,
+          "remote_temp": 50.1
+        },
+        "before_c": {
+          "pl_temp": 47.2,
+          "ps_temp": 49.3,
+          "remote_temp": 49.4
+        }
+      }
+    },
+    "job_id": "group-21-1b3b0872-225",
+    "log_excerpt": "  starting: /home/xilinx/grader/jobs/group-21-1b3b0872-225/llama-server -m <model> -t 1 -tb 1 --host 127.0.0.1 --port 8080 --no-warmup\n  server ready in 24.9s\n  mode: chat (/v1/chat/completions)  threads: 1\n\n[hellaswag] 20 items\n    1/20   score=0.000 (39.54s)\n    2/20   score=0.420 (38.94s)\n    3/20   score=0.000 (49.45s)\n    4/20   score=0.000 (32.29s)\n    5/20   score=0.000 (46.10s)\n    6/20   score=0.416 (37.99s)\n    7/20   score=0.000 (41.86s)\n    8/20   score=0.876 (50.58s)\n    9/20   score=0.246 (43.77s)\n   10/20   score=0.000 (53.98s)\n   11/20   score=0.589 (44.53s)\n   12/20   score=0.000 (42.36s)\n   13/20   score=0.000 (52.86s)\n   14/20   score=0.000 (36.68s)\n   15/20   score=0.717 (44.51s)\n   16/20   score=0.000 (47.31s)\n   17/20   score=0.341 (33.94s)\n   18/20   score=0.000 (35.38s)\n   19/20   score=0.000 (51.03s)\n   20/20   score=0.704 (44.53s)\n\n[arc_easy] 20 items\n    1/20   score=0.000 (30.78s)\n    2/20   score=0.000 (24.77s)\n    3/20   score=0.000 (17.62s)\n    4/20   score=0.000 (38.18s)\n    5/20   score=0.000 (26.69s)\n    6/20   score=0.000 (23.16s)\n    7/20   score=0.150 (31.47s)\n    8/20   score=0.000 (23.09s)\n    9/20   score=0.636 (43.84s)\n   10/20   score=0.000 (33.37s)\n   11/20   score=0.000 (21.93s)\n   12/20   score=0.000 (30.78s)\n   13/20   score=0.000 (19.15s)\n   14/20   score=0.000 (32.27s)\n   15/20   score=0.266 (24.76s)\n   16/20   score=0.000 (16.48s)\n   17/20   score=0.000 (32.29s)\n   18/20   score=0.000 (34.69s)\n   19/20   score=0.536 (33.92s)\n   20/20   score=0.091 (25.62s)\n\n[ifeval] 10 items\n    1/10   score=0.500 (67.86s)\n    2/10   score=0.500 (47.77s)\n    3/10   score=1.000 (25.35s)\n    4/10   score=1.000 (46.52s)\n    5/10   score=0.500 (56.30s)\n    6/10   score=0.500 (74.51s)\n    7/10   score=1.000 (21.88s)\n    8/10   score=0.000 (88.18s)\n    9/10   score=0.500 (10.66s)\n   10/10   score=1.000 (74.69s)\nscore       25.0 / 100\nthroughput  1.27 tok/s",
+    "report": {
+      "performance": {
+        "tokens_per_second": 1.27
+      },
+      "quality": {
+        "score_100": 25.0
+      }
+    },
+    "schema_version": 1,
+    "status": "ok",
+    "warnings": []
+  },
+  "repo": "ECE382M-20/ece382m-20-fa26-project-group-21",
+  "schema_version": 1,
+  "team": "group-21",
+  "team_name": null
+}
