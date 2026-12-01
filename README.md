@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-01 11:30:09 UTC · 143 run(s) across 19 team(s).
+Generated 2026-12-01 12:28:17 UTC · 144 run(s) across 20 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -28,6 +28,7 @@ To be ranked, a run needs a score of at least 20 and at least 0.5 tok/s. Runs be
 | Team 7 | 51.5 | 4.28 | `c1a7012d` | 0 |
 | Team 6 | 54.8 | 2.26 | `46fd123c` | 0 |
 | group-21 | 25.0 | 1.27 | `1b3b0872` | 0 |
+| group-24 | 53.5 | 0.58 | `cc1fa906` | 0 |
 | Team 18 | 51.5 | 0.53 | `f89f22dc` | 0 |
 
 ## Most accurate passing run per team
@@ -44,6 +45,7 @@ To be ranked, a run needs a score of at least 20 and at least 0.5 tok/s. Runs be
 | Team 17 | 61.8 | 2.09 | `0cfa1dcb` | 0 |
 | Team 10 | 57.1 | 10.02 | `b8afec6b` | 1 |
 | Team 6 | 54.8 | 2.26 | `46fd123c` | 0 |
+| group-24 | 53.5 | 0.58 | `cc1fa906` | 0 |
 | Team 11 | 53.3 | 1.99 | `37cd7b01` | 0 |
 | Team 2 | 52.4 | 2.71 | `5fedcf69` | 1 |
 | Team 7 | 51.5 | 4.28 | `c1a7012d` | 0 |
