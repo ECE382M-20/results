@@ -48,18 +48,11 @@
       "tokens_per_second": 5.4
     },
     {
-      "commit": "95a81def4fe108ea1aa318aff2947228439239bf",
+      "commit": "0c51286042ed16b7ad6f1676d2f93e913b18553e",
       "score_100": 63.8,
       "team": "group-18",
       "team_name": "Team 1",
-      "tokens_per_second": 7.48
-    },
-    {
-      "commit": "301bad390e7d5ccb0be93874144f956f3a5818fa",
-      "score_100": 62.8,
-      "team": "group-18",
-      "team_name": "Team 1",
-      "tokens_per_second": 9.35
+      "tokens_per_second": 9.46
     },
     {
       "commit": "b8afec6b86429fd1784cce2269beef0d8417cd0d",
@@ -111,7 +104,7 @@
       "tokens_per_second": 851.48
     }
   ],
-  "generated_at": 1796185217.2329855,
+  "generated_at": 1796187178.0797794,
   "min_score_100": 20,
   "min_tokens_per_second": 0.5,
   "skipped_runs": 3,
@@ -477,7 +470,7 @@
     "group-18": [
       {
         "commit": "95a81def4fe108ea1aa318aff2947228439239bf",
-        "on_frontier": true,
+        "on_frontier": false,
         "score_100": 63.8,
         "team": "group-18",
         "team_name": "Team 1",
@@ -517,11 +510,19 @@
       },
       {
         "commit": "301bad390e7d5ccb0be93874144f956f3a5818fa",
-        "on_frontier": true,
+        "on_frontier": false,
         "score_100": 62.8,
         "team": "group-18",
         "team_name": "Team 1",
         "tokens_per_second": 9.35
+      },
+      {
+        "commit": "0c51286042ed16b7ad6f1676d2f93e913b18553e",
+        "on_frontier": true,
+        "score_100": 63.8,
+        "team": "group-18",
+        "team_name": "Team 1",
+        "tokens_per_second": 9.46
       },
       {
         "commit": "1aca3798fd2aeec3436406267e3ca4fb43780547",
@@ -1110,7 +1111,7 @@
         "tokens_per_second": 1.21
       },
       {
-        "commit": "35f01ef6dcb2e59336ec0512e739a9488d771369",
+        "commit": "04a319ef9fe78258d86074865286e76af853ed98",
         "on_frontier": false,
         "score_100": 83.2,
         "team": "group-8",
@@ -1118,7 +1119,7 @@
         "tokens_per_second": 2.05
       },
       {
-        "commit": "04a319ef9fe78258d86074865286e76af853ed98",
+        "commit": "35f01ef6dcb2e59336ec0512e739a9488d771369",
         "on_frontier": false,
         "score_100": 83.2,
         "team": "group-8",
@@ -1433,5 +1434,5 @@
       }
     ]
   },
-  "total_runs": 162
+  "total_runs": 163
 }
