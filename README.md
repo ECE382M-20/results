@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-02 03:43:19 UTC · 161 run(s) across 22 team(s).
+Generated 2026-12-02 04:20:17 UTC · 162 run(s) across 22 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -36,7 +36,7 @@ Generated 2026-12-02 03:43:19 UTC · 161 run(s) across 22 team(s).
 | team | score | tok/s | commit | frontier runs |
 | --- | ---: | ---: | --- | ---: |
 | [Team 24](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-12) | 87.2 | 2.75 | [`4c879b47`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-12/commit/4c879b47d32ac11bf362e828d0a44f31a402d5fb) | 3 |
-| [Team 12](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8) | 83.2 | 2.05 | [`04a319ef`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8/commit/04a319ef9fe78258d86074865286e76af853ed98) | 2 |
+| [Team 12](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8) | 83.2 | 2.05 | [`35f01ef6`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8/commit/35f01ef6dcb2e59336ec0512e739a9488d771369) | 2 |
 | [Team 17](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15) | 80.7 | 1.62 | [`d1d9ab95`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15/commit/d1d9ab954f93897a1ff205c64bfccce91c943eb9) | 0 |
 | [Team 8](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3) | 74.9 | 2.25 | [`1fc55f46`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3/commit/1fc55f465c9c95427835e60ba1e2a4d58f947396) | 0 |
 | [Team 15](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16) | 74.0 | 4.82 | [`388a3220`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16/commit/388a3220eee91561bb04f3e2c56b52531685200b) | 0 |
