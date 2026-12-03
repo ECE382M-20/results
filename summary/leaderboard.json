@@ -34,6 +34,13 @@
       "tokens_per_second": 4.48
     },
     {
+      "commit": "96014c7d4d680b3c87355c46913161be54587da7",
+      "score_100": 81.1,
+      "team": "group-8",
+      "team_name": "Team 12",
+      "tokens_per_second": 4.7
+    },
+    {
       "commit": "8a7d02a6a8258303dac04bbe737e13b9698357ea",
       "score_100": 77.1,
       "team": "group-12",
@@ -90,7 +97,7 @@
       "tokens_per_second": 1368.44
     }
   ],
-  "generated_at": 1796330999.4959512,
+  "generated_at": 1796336818.8674889,
   "min_score_100": 20,
   "min_tokens_per_second": 0.5,
   "skipped_runs": 3,
@@ -1443,6 +1450,14 @@
         "tokens_per_second": 4.67
       },
       {
+        "commit": "96014c7d4d680b3c87355c46913161be54587da7",
+        "on_frontier": true,
+        "score_100": 81.1,
+        "team": "group-8",
+        "team_name": "Team 12",
+        "tokens_per_second": 4.7
+      },
+      {
         "commit": "625471d7c817a781f17bc4bd28b9060b57052bbe",
         "on_frontier": false,
         "score_100": 26.7,
@@ -1654,5 +1669,5 @@
       }
     ]
   },
-  "total_runs": 192
+  "total_runs": 193
 }
