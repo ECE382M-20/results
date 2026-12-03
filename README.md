@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-03 18:13:52 UTC · 191 run(s) across 23 team(s).
+Generated 2026-12-03 20:49:59 UTC · 192 run(s) across 23 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -41,7 +41,7 @@ Generated 2026-12-03 18:13:52 UTC · 191 run(s) across 23 team(s).
 | [Team 17](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15) | 80.7 | 1.62 | [`d1d9ab95`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15/commit/d1d9ab954f93897a1ff205c64bfccce91c943eb9) | 0 |
 | [Team 8](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3) | 74.9 | 2.25 | [`1fc55f46`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3/commit/1fc55f465c9c95427835e60ba1e2a4d58f947396) | 0 |
 | [Team 15](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16) | 74.0 | 4.82 | [`388a3220`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16/commit/388a3220eee91561bb04f3e2c56b52531685200b) | 0 |
-| [Team 20](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23) | 72.7 | 1.40 | [`20de8a47`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23/commit/20de8a4728461ea8aebb66cebb35119613dadf37) | 0 |
+| [Team 20](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23) | 73.8 | 1.81 | [`99eb87d7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23/commit/99eb87d7ca41af724c15d362f013bcc3f57bbe7d) | 0 |
 | [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 70.2 | 2.12 | [`db83b780`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/db83b78024ba7c0a8629479e18413dca5fb43c94) | 1 |
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 70.1 | 12.44 | [`10f0852e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/10f0852e0f52d1fd801ea347b85851694326c70b) | 2 |
 | [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 63.8 | 9.46 | [`0c512860`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/0c51286042ed16b7ad6f1676d2f93e913b18553e) | 0 |
