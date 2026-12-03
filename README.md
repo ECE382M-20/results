@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-03 17:41:34 UTC · 189 run(s) across 23 team(s).
+Generated 2026-12-03 17:59:50 UTC · 190 run(s) across 23 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -22,7 +22,7 @@ Generated 2026-12-03 17:41:34 UTC · 189 run(s) across 23 team(s).
 | [Team 12](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8) | 48.4 | 11.35 | [`aafda2a8`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8/commit/aafda2a8211005c4f96f17222f2b9363c097b436) | 1 |
 | [Team 11](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-9) | 48.9 | 11.22 | [`ada002c9`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-9/commit/ada002c9b6c1434e3b17010366569115df338465) | 0 |
 | [Team 24](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-12) | 41.3 | 10.38 | [`0f50d794`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-12/commit/0f50d7940ec17f9c7d592b9d7f05771b4790b2f9) | 3 |
-| [Team 17](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15) | 41.0 | 9.59 | [`cf6ecbe0`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15/commit/cf6ecbe07f2e366b4a38d45babaa3bc4079b44ef) | 0 |
+| [Team 17](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15) | 37.3 | 9.88 | [`93526d93`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-15/commit/93526d93d84ef8e20e5bf96c50baa167ff85b0fa) | 0 |
 | [Team 8](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3) | 46.6 | 9.57 | [`ed8bb270`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-3/commit/ed8bb27018c3a07e7e6ad56da2c26b413d4d86ba) | 0 |
 | [Team 16](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-26) | 53.3 | 5.50 | [`209c4fc3`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-26/commit/209c4fc31574987883d2bcf315b3a76d3aa33643) | 0 |
 | [Team 15](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16) | 74.0 | 4.82 | [`388a3220`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16/commit/388a3220eee91561bb04f3e2c56b52531685200b) | 0 |
