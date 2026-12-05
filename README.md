@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-04 23:29:15 UTC · 206 run(s) across 23 team(s).
+Generated 2026-12-05 04:16:40 UTC · 207 run(s) across 23 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -15,7 +15,7 @@ Generated 2026-12-04 23:29:15 UTC · 206 run(s) across 23 team(s).
 | [Team 9](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10) | 22.9 | 36.60 | [`e4bcbb2e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10/commit/e4bcbb2e7c7ec5227dee992afaa1c740974d5418) | 0 |
 | [Team 14](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25) | 43.5 | 26.64 | [`a4f2fd6c`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25/commit/a4f2fd6cfb046b509c69353993c39d62d59567b8) | 0 |
 | [Team 7](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-21) | 73.9 | 20.62 | [`5fc9c0ea`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-21/commit/5fc9c0ead4be9a65e175bcb5d9103261970276dc) | 1 |
-| [Team 10](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5) | 57.0 | 19.66 | [`037d9c19`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5/commit/037d9c193881e69ab391e38102a983188975c44b) | 0 |
+| [Team 10](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5) | 48.6 | 20.55 | [`04d61054`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5/commit/04d6105494c34d4b0741ab366f3281c681dd0d2a) | 0 |
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 67.6 | 16.94 | [`57b81a7b`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/57b81a7b7ddb1a3acfb68c78123de87e173fe84b) | 0 |
 | [Team 6](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-27) | 44.2 | 13.49 | [`9b0b68f7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-27/commit/9b0b68f76d9b2cbb888a176abb0b11ff1ad66a96) | 0 |
 | [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 51.0 | 13.41 | [`68c4d3e3`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/68c4d3e37becb0993bd373ac78740b87ff9f72bc) | 0 |
