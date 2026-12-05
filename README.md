@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-05 06:16:36 UTC · 211 run(s) across 23 team(s).
+Generated 2026-12-05 19:42:35 UTC · 212 run(s) across 23 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -17,7 +17,7 @@ Generated 2026-12-05 06:16:36 UTC · 211 run(s) across 23 team(s).
 | [Team 10](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5) | 47.5 | 26.57 | [`2ffc080b`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5/commit/2ffc080b0150b93580b663632f5db9b892842615) | 2 |
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 67.5 | 21.74 | [`4a036349`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/4a036349279ebdf0146d805acb66ee55b17d349d) | 1 |
 | [Team 7](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-21) | 73.9 | 20.62 | [`5fc9c0ea`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-21/commit/5fc9c0ead4be9a65e175bcb5d9103261970276dc) | 1 |
-| [Team 6](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-27) | 44.2 | 13.49 | [`9b0b68f7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-27/commit/9b0b68f76d9b2cbb888a176abb0b11ff1ad66a96) | 0 |
+| [Team 6](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-27) | 44.2 | 13.50 | [`25c2de39`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-27/commit/25c2de399b3234fe9402efd756adc1c395016d1b) | 0 |
 | [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 51.0 | 13.41 | [`68c4d3e3`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/68c4d3e37becb0993bd373ac78740b87ff9f72bc) | 0 |
 | [Team 16](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-26) | 51.9 | 13.06 | [`6551d1c3`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-26/commit/6551d1c3faed579159a747fe698db9be62c60b96) | 0 |
 | [Team 12](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8) | 48.4 | 11.35 | [`aafda2a8`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-8/commit/aafda2a8211005c4f96f17222f2b9363c097b436) | 2 |
