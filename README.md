@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-06 21:05:56 UTC · 219 run(s) across 23 team(s).
+Generated 2026-12-06 22:11:26 UTC · 220 run(s) across 23 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -10,7 +10,7 @@ Generated 2026-12-06 21:05:56 UTC · 219 run(s) across 23 team(s).
 | --- | ---: | ---: | --- | ---: |
 | [Team 2](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-2) | 32.9 | 1368.44 | [`b0650782`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-2/commit/b06507821e8e8428789c0c8a8945fcd4ebd9cc0b) | 1 |
 | [Team 23](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-4) | 30.0 | 607.30 | [`f368481e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-4/commit/f368481e7b88ef1e329eccf1a6da2e0c1cc24ee7) | 1 |
-| [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 45.5 | 77.69 | [`5eae25f0`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/5eae25f017dfbe7bc14f2136e0e2d086cca10a71) | 1 |
+| [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 45.5 | 77.69 | [`5eae25f0`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/5eae25f017dfbe7bc14f2136e0e2d086cca10a71) | 2 |
 | [Team 20](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23) | 22.9 | 72.48 | [`b047746f`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23/commit/b047746fb7f0a8bce7a31abaf9212a344e4eb4f5) | 0 |
 | [Team 9](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10) | 22.9 | 36.60 | [`e4bcbb2e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10/commit/e4bcbb2e7c7ec5227dee992afaa1c740974d5418) | 0 |
 | [Team 10](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5) | 50.0 | 29.96 | [`bb8d0fdc`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5/commit/bb8d0fdcfa5c5830dcf9beadd5c1d135a074d0ed) | 2 |
@@ -44,7 +44,7 @@ Generated 2026-12-06 21:05:56 UTC · 219 run(s) across 23 team(s).
 | [Team 15](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16) | 74.0 | 4.82 | [`388a3220`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-16/commit/388a3220eee91561bb04f3e2c56b52531685200b) | 0 |
 | [Team 7](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-21) | 73.9 | 20.62 | [`5fc9c0ea`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-21/commit/5fc9c0ead4be9a65e175bcb5d9103261970276dc) | 1 |
 | [Team 20](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23) | 73.8 | 1.81 | [`99eb87d7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-23/commit/99eb87d7ca41af724c15d362f013bcc3f57bbe7d) | 0 |
-| [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 70.2 | 2.12 | [`db83b780`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/db83b78024ba7c0a8629479e18413dca5fb43c94) | 1 |
+| [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 70.2 | 2.12 | [`db83b780`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/db83b78024ba7c0a8629479e18413dca5fb43c94) | 2 |
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 70.1 | 12.44 | [`10f0852e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/10f0852e0f52d1fd801ea347b85851694326c70b) | 1 |
 | [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 63.8 | 9.46 | [`0c512860`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/0c51286042ed16b7ad6f1676d2f93e913b18553e) | 0 |
 | [Team 9](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10) | 60.9 | 20.30 | [`045213a4`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10/commit/045213a427fdfec86b0958380765099672890614) | 0 |
