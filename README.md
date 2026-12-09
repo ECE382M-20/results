@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-09 15:49:36 UTC · 250 run(s) across 23 team(s).
+Generated 2026-12-09 17:13:35 UTC · 251 run(s) across 23 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -49,7 +49,7 @@ Generated 2026-12-09 15:49:36 UTC · 250 run(s) across 23 team(s).
 | [Team 22](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-17) | 70.4 | 4.67 | [`e5b5c409`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-17/commit/e5b5c4099ce73f1a1578393740290707d985a76c) | 0 |
 | [Team 13](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14) | 70.2 | 2.12 | [`db83b780`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-14/commit/db83b78024ba7c0a8629479e18413dca5fb43c94) | 3 |
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 70.1 | 12.44 | [`10f0852e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/10f0852e0f52d1fd801ea347b85851694326c70b) | 1 |
-| [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 63.8 | 9.46 | [`0c512860`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/0c51286042ed16b7ad6f1676d2f93e913b18553e) | 0 |
+| [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 64.8 | 6.29 | [`d5cfdce7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/d5cfdce7e1a52131485abd21bcf742168d0b50b3) | 0 |
 | [Team 9](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10) | 60.9 | 20.30 | [`045213a4`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10/commit/045213a427fdfec86b0958380765099672890614) | 0 |
 | [Team 10](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5) | 57.1 | 10.02 | [`b8afec6b`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-5/commit/b8afec6b86429fd1784cce2269beef0d8417cd0d) | 1 |
 | [Team 14](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25) | 54.5 | 26.03 | [`bc8672a2`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25/commit/bc8672a2c0b3bd15fd9d41c97c648e0c89992df6) | 1 |
