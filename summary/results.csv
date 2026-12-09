@@ -1,6 +1,7 @@
 team,commit,finished_at,passed,score_100,tokens_per_second,prefill_tok_s,ttft_ms_median,ttft_ms_p95,load_s,peak_rss_mb,prompt_tokens,generated_tokens,wall_clock_s
-group-1,4d288d29d92edb00e0ae8a193a5f02bc803e0e47,,True,54.0,4.69,,,,,,,,
+group-1,269c37e68b6bab875254b7b8dfca7083b2c8343b,,True,54.0,4.68,,,,,,,,
 group-1,f89f22dc01acef96d687d0f33e456ebb8bae3e3b,1795509037.1309767,True,51.5,0.53,,,,,,,,
+group-1,4d288d29d92edb00e0ae8a193a5f02bc803e0e47,1796844236.6497116,True,54.0,4.69,,,,,,,,
 group-10,29c1e047a43a88c88513ae79f048453ed56e1067,1795653111.862497,True,40.0,4.11,,,,,,,,
 group-10,68cb9e60ed252af6a1b6ab483686ef0834cbfddf,1795676761.259929,True,41.6,5.63,,,,,,,,
 group-10,4778a0b7ae380e7cc5deeb6b5e128fda6de1952c,1795714386.3613548,True,41.6,7.26,,,,,,,,
