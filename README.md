@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-10 11:49:40 UTC · 280 run(s) across 24 team(s).
+Generated 2026-12-10 17:23:49 UTC · 281 run(s) across 24 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
@@ -54,7 +54,7 @@ Generated 2026-12-10 11:49:40 UTC · 280 run(s) across 24 team(s).
 | [Team 4](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20) | 70.1 | 12.44 | [`10f0852e`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-20/commit/10f0852e0f52d1fd801ea347b85851694326c70b) | 0 |
 | [Team 1](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18) | 64.8 | 6.29 | [`d5cfdce7`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-18/commit/d5cfdce7e1a52131485abd21bcf742168d0b50b3) | 0 |
 | [Team 9](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10) | 60.9 | 20.30 | [`045213a4`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-10/commit/045213a427fdfec86b0958380765099672890614) | 0 |
-| [Team 14](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25) | 54.5 | 29.67 | [`45196c6a`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25/commit/45196c6a95e8becb297b0f3d32a53c2e3707a2c7) | 0 |
+| [Team 14](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25) | 57.1 | 16.53 | [`cb62095a`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-25/commit/cb62095af3ba1eeb7283565b35e2e1fa9a03c22e) | 0 |
 | [Team 18](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-1) | 54.0 | 4.69 | [`4d288d29`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-1/commit/4d288d29d92edb00e0ae8a193a5f02bc803e0e47) | 0 |
 | [Team 11](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-9) | 53.3 | 1.99 | [`37cd7b01`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-9/commit/37cd7b013767b5425c799a00720a00e861a05112) | 0 |
 | [Team 2](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-2) | 52.4 | 2.71 | [`5fedcf69`](https://github.com/ECE382M-20/ece382m-20-fa26-project-group-2/commit/5fedcf6998a716ec282c6b034ea968dfeb8b4543) | 2 |
