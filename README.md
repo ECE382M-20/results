@@ -1,6 +1,6 @@
 # Results
 
-Generated 2026-12-10 20:56:26 UTC · 290 run(s) across 24 team(s).
+Generated 2026-12-10 21:40:15 UTC · 291 run(s) across 24 team(s).
 
 ![Pareto frontier](summary/pareto.png)
 
