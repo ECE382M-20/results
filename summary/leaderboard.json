@@ -76,7 +76,7 @@
       "tokens_per_second": 1840.36
     }
   ],
-  "generated_at": 1796934049.7330048,
+  "generated_at": 1796936186.6306248,
   "min_score_100": 20,
   "min_tokens_per_second": 0.5,
   "skipped_runs": 4,
@@ -367,6 +367,14 @@
         "team": "group-13",
         "team_name": "Team 21",
         "tokens_per_second": 7.27
+      },
+      {
+        "commit": "0ca8a8888f7ed4f950cd8fd8deb0da6a19ae5e96",
+        "on_frontier": false,
+        "score_100": 26.3,
+        "team": "group-13",
+        "team_name": "Team 21",
+        "tokens_per_second": 8.92
       }
     ],
     "group-14": [
@@ -2410,5 +2418,5 @@
       }
     ]
   },
-  "total_runs": 289
+  "total_runs": 290
 }
